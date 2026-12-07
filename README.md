@@ -8,4 +8,5 @@ Permum Version Is Free Wait For Upload.....
   - Step 3 : git clone https://github.com/SSQ-Termux/SSQ.git
    - Step 4 : cd SSQ
 - Step 5 : python SSQ.py
-@ This Code I Have Bug For Get Fix Version Download Permum
+
+# @ This Code I Have Bug For Get Fix Version Download Permum
